@@ -11,7 +11,7 @@ pagination:
 params:
   env: production
   author: Terrance
-  description: A lazy person's notes on Linux and tech — configs, dotfiles, and things I keep forgetting.
+  description: "A lazy person's notes on Linux and tech: configs, dotfiles, and things I keep forgetting."
   defaultTheme: auto
   ShowReadingTime: true
   ShowCodeCopyButtons: true
@@ -20,7 +20,7 @@ params:
   homeInfoParams:
     Title: "lazy linux"
     Content: >
-      Notes to my future self — configs, dotfiles, and things I keep forgetting.
+      Notes to my future self: configs, dotfiles, and things I keep forgetting.
       Written by a forty-something in Cape Town who just wants his tools to work.
 
   socialIcons:

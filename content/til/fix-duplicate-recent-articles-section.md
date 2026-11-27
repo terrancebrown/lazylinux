@@ -41,3 +41,4 @@ diff layouts/partials/home/profile.html themes/blowfish/layouts/partials/home/pr
 git rm layouts/partials/home/profile.html
 git commit -m "Remove stale profile.html override; duplicate Recent section"
 git push origin main
+```

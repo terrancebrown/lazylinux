@@ -10,7 +10,7 @@ Check whether the theme is actually on disk:
 git submodule status
 ```
 
-A `-` before the hash means the submodule is not initialised — the theme folder is empty and `hugo server` fails to find the theme. Bit me on countingbeans after the theme was added from another machine.
+A `-` before the hash means the submodule is not initialised: the theme folder is empty and `hugo server` fails to find the theme. Bit me on countingbeans after the theme was added from another machine.
 
 Fill the folder in:
 ```bash
@@ -22,4 +22,4 @@ Swap in whichever path the status output shows. Freshly cloned the whole repo? G
 git submodule update --init --recursive
 ```
 
-One-time per clone — a later `git pull` does not empty it again. Confirm with `hugo server`; the site builds once the theme files are present.
+One-time per clone: a later `git pull` does not empty it again. Confirm with `hugo server`; the site builds once the theme files are present.

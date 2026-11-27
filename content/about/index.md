@@ -6,7 +6,7 @@ ShowReadingTime: false
 hideAuthor: true
 ---
 
-Lazy Linux is a personal notes site run by Terrance Brown — a forty-something in Cape Town who just wants his tools to work.
+Lazy Linux is a personal notes site run by Terrance Brown, a forty-something in Cape Town who just wants his tools to work.
 
 No tutorials. No sponsored content. Just notes to my future self: fixes for problems in [TIL](/til/), and config records in [Configs](/configs/).
 

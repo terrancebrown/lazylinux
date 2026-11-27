@@ -13,7 +13,7 @@ Everything runs through an alias, defined in `.zshrc` on every machine:
 alias dotfiles='git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME'
 ```
 
-Works in interactive shells only — scripts and cron jobs need the full form spelt out:
+Works in interactive shells only: scripts and cron jobs need the full form spelt out:
 
 ```bash
 git --git-dir=$HOME/.dotfiles/ --work-tree=$HOME <command>
@@ -44,16 +44,16 @@ If `checkout` refuses because existing files would be overwritten (default `.bas
 
 Gotchas:
 
-- `add -A` can hang — it scans all of `$HOME` (Videos, Downloads, `.cache`, containers). Prefer `add -u` or explicit paths.
-- Tracked a secret by accident — `dotfiles rm --cached <file>` untracks without deleting.
-- Merge conflicts on pull — resolve as usual: edit, `dotfiles add <file>`, `dotfiles commit`.
-- Push rejected with "remote contains work you do not have" — `dotfiles pull --no-rebase` first, then push.
-- Pull says "divergent branches" — same fix: `pull --no-rebase` merges, then `push`. Or set a standing answer with `dotfiles config --local pull.rebase false`.
+- `add -A` can hang: it scans all of `$HOME` (Videos, Downloads, `.cache`, containers). Prefer `add -u` or explicit paths.
+- Tracked a secret by accident: `dotfiles rm --cached <file>` untracks without deleting.
+- Merge conflicts on pull: resolve as usual (edit, `dotfiles add <file>`, `dotfiles commit`).
+- Push rejected with "remote contains work you do not have"? `dotfiles pull --no-rebase` first, then push.
+- Pull says "divergent branches". Same fix: `pull --no-rebase` merges, then `push`. Or set a standing answer with `dotfiles config --local pull.rebase false`.
 
 What's tracked:
 
-- `.zshrc` — shell config, carries the `dotfiles` alias itself
-- `.config/micro` — micro editor settings
-- `README.md` — full command reference for this setup
+- `.zshrc`: shell config, carries the `dotfiles` alias itself
+- `.config/micro`: micro editor settings
+- `README.md`: full command reference for this setup
 
 Full command reference lives in the repo README: https://github.com/terrancebrown/dotfiles
