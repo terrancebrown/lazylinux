@@ -22,6 +22,7 @@ params:
     Content: >
       Notes to my future self: configs, dotfiles, and things I keep forgetting.
       Written by a forty-something in Cape Town who just wants his tools to work.
+      New here? Start with the [terminal commands reference](/commands/).
 
   socialIcons:
     - name: github
