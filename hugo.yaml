@@ -12,6 +12,8 @@ params:
   env: production
   author: Terrance
   description: "A lazy person's notes on Linux and tech: configs, dotfiles, and things I keep forgetting."
+  images:
+    - /share.jpg
   defaultTheme: auto
   ShowReadingTime: true
   ShowCodeCopyButtons: true
