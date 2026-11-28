@@ -3,7 +3,7 @@ locale: en-GB
 title: Lazy Linux
 theme: [PaperMod]
 enableRobotsTXT: true
-mainsections: ["til", "configs"]
+mainsections: ["til", "configs", "commands"]
 
 pagination:
   pagerSize: 10
@@ -41,6 +41,9 @@ menu:
     - name: Configs
       url: /configs/
       weight: 2
+    - name: Commands
+      url: /commands/
+      weight: 3
     - name: About
       url: /about/
-      weight: 3
+      weight: 4
