@@ -1,6 +1,6 @@
 ---
 title: "Check Whether an App Is Actually Using Wayland"
-date: 2026-12-04
+date: 2026-12-04T14:03:27+02:00
 tags: ["wayland", "xwayland", "kde", "electron"]
 draft: false
 ---
