@@ -1,6 +1,6 @@
 ---
 title: "One zshrc, four machines: guarded tool setup"
-date: 2026-12-05T22:10:00+02:00
+date: 2026-12-05T20:45:00+02:00
 tags: ["zsh", "dotfiles"]
 draft: false
 ---

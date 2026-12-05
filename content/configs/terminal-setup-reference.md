@@ -1,6 +1,6 @@
 ---
 title: "My terminal setup: keystrokes, aliases, commands"
-date: 2026-12-05T22:15:00+02:00
+date: 2026-12-05T20:50:00+02:00
 tags: ["zsh", "dotfiles"]
 draft: false
 ---
