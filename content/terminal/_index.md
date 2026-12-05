@@ -3,7 +3,7 @@ title: "Terminal"
 draft: false
 ---
 
-The keystrokes, aliases and commands for my own terminal setup: what to press, what to type, day to day. Works the same on every machine that pulls the bare dotfiles repo. The config itself is documented in the [Configs](/configs/) section.
+The keystrokes, aliases and commands for my own terminal setup: what to press, what to type, day to day. Works the same on every machine that pulls the bare dotfiles repo. Fixes for specific problems live in [TIL](/til/), config records in [Configs](/configs/).
 
 ## History
 
