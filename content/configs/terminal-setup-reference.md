@@ -3,9 +3,11 @@ title: "My terminal setup: keystrokes, aliases, commands"
 date: 2026-12-05T20:50:00+02:00
 tags: ["zsh", "dotfiles"]
 draft: false
+hideMeta: true
+ShowPostNavLinks: false
 ---
 
-A reference for the zsh setup carried in the bare dotfiles repo. The config is documented in [One zshrc, four machines](/configs/portable-zshrc-guarded-tools/); this page is the muscle-memory side: what to press, what to type, day to day. Works the same on every machine that pulls the repo.
+The keystrokes, aliases and commands for my own terminal setup: what to press, what to type, day to day. Works the same on every machine that pulls the bare dotfiles repo. The config itself is documented in the [Configs](/configs/) section.
 
 ## History
 
