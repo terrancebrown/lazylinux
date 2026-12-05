@@ -3,7 +3,7 @@ title: "Commands"
 draft: false
 ---
 
-Terminal commands for reference: the ones worth knowing on any distro, one command, one line. Distro differences are in the package table below. Fixes for specific problems live in [TIL](/til/), config records in [Configs](/configs/), Arch upkeep on the [Arch maintenance](/configs/arch-maintenance/) page, and my own terminal setup on the [Terminal](/configs/terminal-setup-reference/) page.
+Terminal commands for reference: the ones worth knowing on any distro, one command, one line. Distro differences are in the package table below. Fixes for specific problems live in [TIL](/til/), config records in [Configs](/configs/), and my own terminal setup on the [Terminal](/configs/terminal-setup-reference/) page.
 
 ## Getting around
 
