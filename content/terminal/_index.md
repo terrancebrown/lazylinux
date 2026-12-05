@@ -1,10 +1,6 @@
 ---
-title: "My terminal setup: keystrokes, aliases, commands"
-date: 2026-12-05T20:50:00+02:00
-tags: ["zsh", "dotfiles"]
+title: "Terminal"
 draft: false
-hideMeta: true
-ShowPostNavLinks: false
 ---
 
 The keystrokes, aliases and commands for my own terminal setup: what to press, what to type, day to day. Works the same on every machine that pulls the bare dotfiles repo. The config itself is documented in the [Configs](/configs/) section.

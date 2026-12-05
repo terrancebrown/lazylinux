@@ -52,7 +52,7 @@ menu:
       url: /commands/
       weight: 3
     - name: Terminal
-      url: /configs/terminal-setup-reference/
+      url: /terminal/
       weight: 4
     - name: About
       url: /about/
