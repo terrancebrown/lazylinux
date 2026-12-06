@@ -63,6 +63,9 @@ menu:
     - name: Terminal
       url: /terminal/
       weight: 4
+    - name: Search
+      url: /search/
+      weight: 5
     - name: About
       url: /about/
-      weight: 5
+      weight: 6
