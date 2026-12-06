@@ -5,6 +5,26 @@ draft: false
 
 The keystrokes, aliases and commands for my own terminal setup: what to press, what to type, day to day. Works the same on every machine that pulls the bare dotfiles repo. Fixes for specific problems live in [TIL](/til/), config records in [Configs](/configs/).
 
+## The tools
+
+```
+zsh                   the shell itself, replacing bash
+micro                 terminal text editor, until Neovim is learned
+starship              the prompt: directory, git status, command duration
+Ghostty / Konsole     the terminal emulator hosting the shell
+fzf                   fuzzy finder: Ctrl-R history, Ctrl-T files, ** Tab
+zoxide                z foo jumps to the most-used matching directory
+eza                   ls with colours and icons, aliased as ls
+bat                   cat with syntax highlighting, aliased as cat
+zsh-autosuggestions   suggests history in grey, accept with right arrow
+zsh-syntax-highlighting  valid commands green, typos red, as you type
+```
+
+Each loads only where it exists; the guarded setup lives in the
+[portable zshrc](/configs/portable-zshrc-guarded-tools/) record. Fedora does
+not package starship, so that one machine installs it from its official
+installer instead.
+
 ## History
 
 Persists across sessions and reboots (`~/.zsh_history`, 50 000 entries, duplicates pruned).

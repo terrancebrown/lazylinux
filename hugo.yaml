@@ -5,11 +5,20 @@ theme: [PaperMod]
 enableRobotsTXT: true
 mainsections: ["til", "configs", "commands"]
 
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON # necessary for search
+
 pagination:
   pagerSize: 10
 
 params:
   env: production
+  label:
+    icon: /favicon.ico
+    text: "lazy linux"
   author: Terrance
   description: "A lazy person's notes on Linux and tech: configs, dotfiles, and things I keep forgetting."
   images:
