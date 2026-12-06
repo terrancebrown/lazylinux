@@ -77,7 +77,7 @@ Hugo sites:
 sg              # hugo server, stationerygamer
 tb              # hugo server, terrancebrown
 ll              # hugo server, lazylinux
-lp              # cd to lekkerpage
+lk              # cd to lekkerpage
 cb              # hugo server, countingbeans
 ```
 
