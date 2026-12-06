@@ -7,7 +7,7 @@ The keystrokes, aliases and commands for my own terminal setup: what to press, w
 
 ## History
 
-Persists across sessions and reboots (`~/.zsh_history`, 10 000 entries, duplicates pruned).
+Persists across sessions and reboots (`~/.zsh_history`, 50 000 entries, duplicates pruned).
 
 ```bash
 history                 # the saved list, oldest first

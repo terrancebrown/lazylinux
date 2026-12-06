@@ -19,13 +19,14 @@ Plugins live in different places per OS, so search the likely paths and stop at 
 ```zsh
 for _zsh in /opt/homebrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh \
             /home/linuxbrew/.linuxbrew/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh \
+            /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh \
             /usr/share/zsh/plugins/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh; do
   [ -f "$_zsh" ] && source "$_zsh" && break
 done
 unset _zsh
 ```
 
-That covers `/opt/homebrew` on Apple Silicon, `/home/linuxbrew` on Linux brew, and distro packages on Debian and Fedora. Same pattern for fzf and zsh-autosuggestions.
+That covers `/opt/homebrew` on Apple Silicon, `/home/linuxbrew` on Linux brew, and distro packages on Debian and Fedora. Same pattern for fzf and zsh-autosuggestions. Distro paths differ more than expected: Fedora puts plugins at `/usr/share/<plugin>/` (not the Arch-style `/usr/share/zsh/plugins/`) and fzf's scripts at `/usr/share/fzf/shell/`. Check with `rpm -ql <package>` and put each real path in the loop; a missed path fails silently.
 
 What stays out of the shared file goes in an untracked `.zshrc.local`: brew shellenv paths, cargo, machine-specific aliases. The shared `.zshrc` sources it if present:
 
@@ -33,7 +34,7 @@ What stays out of the shared file goes in an untracked `.zshrc.local`: brew shel
 [ -f ~/.zshrc.local ] && source ~/.zshrc.local
 ```
 
-Bazzite gets its own treatment: immutable base, so `dnf install` does not stick. Terminal tools go in a distrobox container, the container's shell becomes zsh, and the shared config works unchanged.
+Bazzite gets its own treatment: immutable base, so `dnf install` does not stick. Two workable routes. Homebrew on the host works because `/home` is writable on an immutable system, and that is what this setup uses, with `brew shellenv` in `.zshrc.local`. Or put the tools in a distrobox container and make its shell zsh. Either way the shared config runs unchanged; the guarded lines load whichever binaries are visible.
 
 Gotchas:
 
