@@ -1,6 +1,6 @@
 Repo: ~/Sites/lazylinux (branch: main)
 Theme: PaperMod
-Hugo: 0.173.1 is pinned in Cloudflare Pages (HUGO_VERSION, Production and Preview); local Hugo is 0.173.2+extended+withdeploy
+Hugo: 0.173.1 is pinned in Cloudflare Pages (HUGO_VERSION, Production and Preview); local Hugo: Homebrew on macOS (currently 0.173.2), 0.173.1 on Bazzite
 Deployment: Cloudflare Pages via GitHub push to main. Build command: hugo --minify. HUGO_VERSION env var is set to 0.173.1 in both environments.
 Editor: VSCodium (primary), micro in terminal.
 
