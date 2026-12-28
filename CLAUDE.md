@@ -1,7 +1,7 @@
 Repo: ~/Sites/lazylinux (branch: main)
 Theme: PaperMod
-Hugo version: 0.161.1+extended+withdeploy
-Deployment: Cloudflare Pages via GitHub push to main. Build command: hugo --minify. HUGO_VERSION env var is set to 0.161.1.
+Hugo: 0.173.1 is pinned in Cloudflare Pages (HUGO_VERSION, Production and Preview); local Hugo is 0.173.2+extended+withdeploy
+Deployment: Cloudflare Pages via GitHub push to main. Build command: hugo --minify. HUGO_VERSION env var is set to 0.173.1 in both environments.
 Editor: VSCodium (primary), micro in terminal.
 
 Content structure:
